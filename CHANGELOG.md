@@ -1,5 +1,23 @@
 # Changelog
 
+## 0.3.18 — 2026-12-10
+
+- **A part still left as the `new_part` template says so** (#181): `build_part`, `render_preview`,
+  `check` and `export` (failed results and the review-required refusal included) start with a
+  NOTICE while the script is still the template, a 40x20x10 placeholder box or, with
+  `sketch_first`, a 60x30x4 plate. The comparison leaves out the module docstring, where
+  `new_part` puts the name and description, and ignores line endings and trailing spaces; a
+  script copied from a bundled example is never flagged. Over HTTP or SSH the notice says the
+  client's own file tools do not reach the server: send the whole script with `write_part`. The
+  real case: a client edited its downloaded copy, built on the server again and again and got
+  the box. `download_part` now says the copy it brings home is for viewing and slicing, ESSENTIALS
+  rule 5 and AGENTS.md say the same, and `docs/using/tools.md` matches.
+- Printer table: OrcaSlicer 528f6c8f1a4f, adding the Anycubic Kobra 3 Max V2 and the Prusa MK4S
+  MMU3 and MK4S MMU3 HF (#187).
+- Dependencies: numpy 2.5.5, py-gearworks 0.0.25, `setup-uv` 10.4.0, `create-pull-request`
+  8.1.3, `docker/login-action` 4.8.0, `mkdocs-material` 9.8.2 (dev) and `anthropic` 2.16.0
+  (eval) (#185, #188).
+
 ## 0.3.17 — 2026-11-01
 
 - **Replicate a physical part** (#165): a workflow for copying a part you have in hand, often
