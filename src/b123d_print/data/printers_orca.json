@@ -1,7 +1,7 @@
 {
-"source": "OrcaSlicer resources/profiles at https://github.com/SoftFever/OrcaSlicer/tree/b5517b693e898261a6e28f940b110cd62683fede",
+"source": "OrcaSlicer resources/profiles at https://github.com/SoftFever/OrcaSlicer/tree/528f6c8f1a4ff949ca3cce6e7f9da8606f299edd",
 "license_note": "Facts (build volume, nozzle) extracted from OrcaSlicer's AGPL-3.0 profiles; no files copied.",
-"commit": "b5517b693e898261a6e28f940b110cd62683fede",
+"commit": "528f6c8f1a4ff949ca3cce6e7f9da8606f299edd",
 "printers": {
 "afinia_h_1_hs": {
 "label": "Afinia H+1(HS)",
@@ -140,6 +140,15 @@
 },
 "anycubic_kobra_3_max": {
 "label": "Anycubic Kobra 3 Max",
+"vendor": "Anycubic",
+"bed_x": 426.0,
+"bed_y": 420.0,
+"height": 501.0,
+"round_bed": false,
+"nozzle": 0.4
+},
+"anycubic_kobra_3_max_v2": {
+"label": "Anycubic Kobra 3 Max V2",
 "vendor": "Anycubic",
 "bed_x": 426.0,
 "bed_y": 420.0,
@@ -2255,6 +2264,24 @@
 },
 "prusa_mk4s_hf": {
 "label": "Prusa MK4S HF",
+"vendor": "Prusa",
+"bed_x": 250.0,
+"bed_y": 210.0,
+"height": 220.0,
+"round_bed": false,
+"nozzle": 0.4
+},
+"prusa_mk4s_mmu3": {
+"label": "Prusa MK4S MMU3",
+"vendor": "Prusa",
+"bed_x": 250.0,
+"bed_y": 210.0,
+"height": 220.0,
+"round_bed": false,
+"nozzle": 0.4
+},
+"prusa_mk4s_mmu3_hf": {
+"label": "Prusa MK4S MMU3 HF",
 "vendor": "Prusa",
 "bed_x": 250.0,
 "bed_y": 210.0,
