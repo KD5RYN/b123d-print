@@ -34,6 +34,8 @@ def server(tmp_path, monkeypatch):
     monkeypatch.setenv("XDG_CONFIG_HOME", str(tmp_path / "cfg"))
     (tmp_path / "b123d-print.toml").write_text('parts_dir = "parts"\n', encoding="utf-8")
     monkeypatch.setitem(m.STATE, "root", tmp_path)
+    monkeypatch.setitem(m.STATE, "transport", "stdio")  # pinned: other tests in the same worker can leave a
+    monkeypatch.setitem(m.STATE, "ssh_dest", None)  # remote transport behind, and the wording depends on it
     monkeypatch.setitem(m.STATE, "reminded", set())
     monkeypatch.setitem(m.STATE, "queue", None)
     monkeypatch.setitem(m.STATE, "limiter", None)
