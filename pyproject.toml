@@ -35,13 +35,13 @@ build-backend = "uv_build"
 
 [dependency-groups]
 # the eval runner's Claude adapter (eval/, repo only; never a runtime dependency)
-eval = ["anthropic==2.16.0"]
+eval = ["anthropic==2.21.0"]
 dev = [
     "mkdocs==1.6.1",
     "mkdocs-material==9.8.2",
     "pymdown-extensions==12.3",
     "pytest==9.2.0",
-    "pytest-xdist==3.8.0",
+    "pytest-xdist==3.9.0",
 ]
 
 [tool.uv.build-backend]
